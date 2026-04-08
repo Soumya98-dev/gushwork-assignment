@@ -1,7 +1,3 @@
-/* =============================================
-   MANGALAM HDPE PIPES — styles.css
-   ============================================= */
-
 /* === CSS Variables === */
 :root {
   --red: #c0392b;
@@ -420,7 +416,6 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    CAROUSEL & ZOOM
    ============================================= */
 
-/* Outer structure — removed white background wrapper based on instructions */
 .hero-carousel {
   position: relative;
   overflow: visible;
@@ -1702,7 +1697,6 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* =============================================
    RESPONSIVE — 430px (compact phones / 360px design)
-   Enforce consistent 48px vertical and 16px horizontal spacing.
    ============================================= */
 @media (max-width: 430px) {
   html,
